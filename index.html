@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant Isha</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+</head>
+<style>
+    /* CSS will go here */
+
+  :root {
+    --dark-bg: #f3f1ff; 
+    --card-bg: #ffffff;
+    --primary-color: #6a5ae0; /* Purple */
+    --accent-color: #7dd6ff; /* Sky Blue */
+    --text-color: #333;
+    --shadow-color: rgba(106, 90, 224, 0.4);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-color);
+    background: linear-gradient(135deg, #7dd6ff 0%, #b198ff 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    color: #000;
+    text-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.assistant-card {
+    background-color: var(--card-bg);
+    border-radius: 22px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.logo-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+#talk {
+    font-size: 1.25rem;
+    font-weight: 600;
+    padding: 15px 30px;
+    width: 100%;
+    max-width: 300px;
+    border: none;
+    border-radius: 30px;
+    color: white;
+    background: linear-gradient(135deg, #6a5ae0, #9d84ff);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 20px rgba(106, 90, 224, 0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+#talk:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(106, 90, 224, 0.6);
+}
+
+.output {
+    width: 100%;
+    min-height: 50px;
+    background-color: #232327;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    font-style: italic;
+    color: #fff;
+    border-left: 6px solid var(--primary-color);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.15);
+}
+
+@media (max-width:425px) {
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    #talk {
+        font-size: 1rem;
+    }
+}
+
+
+</style>
+
+<body>
+    <div class="container">
+        <h1>AI Assistant By Isha</h1>
+        <div class="assistant-card">
+            <img src="https://media0.giphy.com/media/v1.Y2lkPTZjMDliOTUyeDVqc2VqOWJ5eTM4anR1NHZ5aDVrcXFjNzg1ejNhZThhZXJ4ejlnZiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/58OujxlE7e19Mjv0gj/200w.gif" alt="AI Assistant Logo" class="logo-img">
+            
+            <button id="talk" onclick="handleclick()">
+                <i class="fas fa-microphone"></i> Say Something
+            </button>
+            
+            <!-- <input type="text" id="textInput" placeholder="Or type your command here..." /> -->
+            
+            <div class="output" id="out">
+                Listening to your command...
+            </div>
+        </div>
+    </div>
+    <script src="https://kit.fontawesome.com/your-font-awesome-kit-code.js" crossorigin="anonymous"></script>
+    <script src="./aiscript.js"></script>
+</body>
+</html>
